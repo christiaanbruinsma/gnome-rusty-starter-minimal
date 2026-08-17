@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>@APP_ID@</id>
+  <name>Gnome Rusty Starter</name>
+  <summary>Minimal Rust + GTK4 + libadwaita starter for GNOME applications</summary>
+  <summary xml:lang="nl">Minimale Rust + GTK4 + libadwaita-starter voor GNOME-toepassingen</summary>
+  <summary xml:lang="de">Minimaler Rust + GTK4 + libadwaita-Starter für GNOME-Anwendungen</summary>
+  <summary xml:lang="fr">Starter minimaliste Rust + GTK4 + libadwaita pour applications GNOME</summary>
+  <summary xml:lang="es">Starter minimalista de Rust + GTK4 + libadwaita para aplicaciones GNOME</summary>
+  <summary xml:lang="it">Starter minimalista Rust + GTK4 + libadwaita per applicazioni GNOME</summary>
+  <summary xml:lang="pt">Starter minimalista de Rust + GTK4 + libadwaita para aplicações GNOME</summary>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+  <url type="homepage">https://github.com/christiaanbruinsma/gnome-rusty-starter-minimal</url>
+  <developer id="io.github.christiaanbruinsma">
+    <name>Christiaan Bruinsma</name>
+  </developer>
+  <description>
+    <p>Gnome Rusty Starter Minimal is a minimal Rust + GTK4 + libadwaita template for GNOME applications. It provides a single application window with a header bar and the reusable platform plumbing (identity, localization, semantic icons, build, packaging, and QA) needed to fork into a real application.</p>
+    <p xml:lang="nl">Gnome Rusty Starter Minimal is een minimale Rust + GTK4 + libadwaita-sjabloon voor GNOME-toepassingen. Het biedt één toepassingsvenster met een kopbalk en de herbruikbare platformonderdelen (identiteit, lokalisatie, semantische iconen, build, verpakking en QA) die nodig zijn om het te vertakken naar een echte toepassing.</p>
+    <p xml:lang="de">Gnome Rusty Starter Minimal ist eine minimale Rust + GTK4 + libadwaita-Vorlage für GNOME-Anwendungen. Sie bietet ein einzelnes Anwendungsfenster mit einer Kopfleiste sowie die wiederverwendbare Plattform-Infrastruktur (Identität, Lokalisierung, semantische Icons, Build, Verpackung und QA), die nötig ist, um sie in eine echte Anwendung abzuspalten.</p>
+    <p xml:lang="fr">Gnome Rusty Starter Minimal est un modèle minimaliste Rust + GTK4 + libadwaita pour les applications GNOME. Il fournit une fenêtre d’application unique avec une barre d’en-tête et la plomberie de plateforme réutilisable (identité, localisation, icônes sémantiques, build, empaquetage et QA) nécessaire pour en dériver une véritable application.</p>
+    <p xml:lang="es">Gnome Rusty Starter Minimal es una plantilla minimalista de Rust + GTK4 + libadwaita para aplicaciones GNOME. Proporciona una única ventana de aplicación con una barra de cabecera y la infraestructura de plataforma reutilizable (identidad, localización, iconos semánticos, build, empaquetado y QA) necesaria para bifurcarla en una aplicación real.</p>
+    <p xml:lang="it">Gnome Rusty Starter Minimal è un modello minimalista Rust + GTK4 + libadwaita per applicazioni GNOME. Fornisce una singola finestra di applicazione con una barra d’intestazione e l’infrastruttura di piattaforma riutilizzabile (identità, localizzazione, icone semantiche, build, packaging e QA) necessaria per derivarne un’applicazione reale.</p>
+    <p xml:lang="pt">O Gnome Rusty Starter Minimal é um modelo minimalista de Rust + GTK4 + libadwaita para aplicações GNOME. Fornece uma única janela de aplicação com uma barra de cabeçalho e a infraestrutura de plataforma reutilizável (identidade, localização, ícones semânticos, build, empacotamento e QA) necessária para derivar uma aplicação real.</p>
+  </description>
+  <launchable type="desktop-id">@APP_ID@.desktop</launchable>
+  <provides>
+    <binary>gnome-rusty-starter-minimal</binary>
+  </provides>
+  <releases>
+    <release version="0.1.0" date="2026-08-17">
+      <description>
+        <p>Initial template release with a minimal single-window layout and reusable Rust + GTK4 + libadwaita platform plumbing.</p>
+      </description>
+    </release>
+  </releases>
+  <content_rating type="oars-1.1" />
+</component>

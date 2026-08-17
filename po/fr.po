@@ -1,0 +1,41 @@
+# Gnome Rusty Starter Minimal - French translation.
+# Copyright (C) 2026 Christiaan Bruinsma
+# This file is distributed under the GPL-3.0-or-later license.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: gnome-rusty-starter-minimal 0.1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-08-17 00:00+0000\n"
+"PO-Revision-Date: 2026-08-17 00:00+0000\n"
+"Last-Translator: Christiaan Bruinsma\n"
+"Language-Team: French\n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: src/application.rs:46
+msgid "Minimal Rust + GTK4 + libadwaita starter for GNOME applications."
+msgstr "Starter minimaliste Rust + GTK4 + libadwaita pour applications GNOME."
+
+#: src/window.rs:12
+msgid "Gnome Rusty Starter"
+msgstr "Gnome Rusty Starter"
+
+#: src/window.rs:22
+msgid "Main Menu"
+msgstr "Menu principal"
+
+#: src/window.rs:33
+msgid "Starter window. Replace this with your application content."
+msgstr "Fenêtre de démarrage. Remplacez ceci par le contenu de votre application."
+
+#: src/window.rs:44
+msgid "About"
+msgstr "À propos"
+
+#: src/window.rs:45
+msgid "Quit"
+msgstr "Quitter"

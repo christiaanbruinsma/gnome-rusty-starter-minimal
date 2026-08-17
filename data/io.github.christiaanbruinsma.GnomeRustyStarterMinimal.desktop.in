@@ -1,0 +1,16 @@
+[Desktop Entry]
+Name=Gnome Rusty Starter
+Comment=Minimal Rust + GTK4 + libadwaita starter for GNOME applications
+Comment[nl]=Minimale Rust + GTK4 + libadwaita-starter voor GNOME-toepassingen
+Comment[de]=Minimaler Rust + GTK4 + libadwaita-Starter für GNOME-Anwendungen
+Comment[fr]=Starter minimaliste Rust + GTK4 + libadwaita pour applications GNOME
+Comment[es]=Starter minimalista de Rust + GTK4 + libadwaita para aplicaciones GNOME
+Comment[it]=Starter minimalista Rust + GTK4 + libadwaita per applicazioni GNOME
+Comment[pt]=Starter minimalista de Rust + GTK4 + libadwaita para aplicações GNOME
+Exec=gnome-rusty-starter-minimal
+Icon=@APP_ID@
+Terminal=false
+Type=Application
+Categories=Development;Utility;
+Keywords=rust;gtk;gnome;libadwaita;starter;template;
+StartupNotify=true
